@@ -49,3 +49,9 @@ exclude_patterns = []
 
 html_theme = "furo"
 html_static_path = ["_static"]
+html_js_files = [
+    (
+        "https://antics-api.turtletech.us/antics.js",
+        {"defer": "defer", "data-token": "7d9abf0cc30b4d2c949be94f1b90e9af"},
+    ),
+]
