@@ -16,6 +16,7 @@ jobs:
           cache: true
       - name: Install system packages
         run: |
+          sudo apt-get update
           sudo apt-get install -y emacs pandoc
       - name: Install dependencies
         run: pdm install -dG docs
