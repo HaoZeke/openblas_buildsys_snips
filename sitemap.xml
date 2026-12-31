@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/addl_design_issues.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/addl_resources.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips._data.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips._utils.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cli.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cmake.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cmake.netlib.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.blas_kernel.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.interface.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.log_parser.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/baseline_setup.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/path_tracing.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/perf_listing.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/printf_debugging.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/debugging/pyspy_tracer.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/feasibility/</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/feasibility/l1_drot.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/nb/interface.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/nb/kernel_blas.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/approval_tests.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/blas_numpy.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/interface.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/testing.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/notes/upstream.html</loc></url>
+  <url><loc>https://haozeke.github.io/openblas_buildsys_snips/roadmap/firststeps.html</loc></url>
+</urlset>

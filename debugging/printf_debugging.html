@@ -4,9 +4,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1"/>
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="index" title="Index" href="../genindex.html" /><link rel="search" title="Search" href="../search.html" /><link rel="next" title="perf listing" href="perf_listing.html" /><link rel="prev" title="Tracing function calls" href="path_tracing.html" />
+        <link rel="canonical" href="https://haozeke.github.io/openblas_buildsys_snips/debugging/printf_debugging.html" />
 
     <!-- Generated with Sphinx 7.2.6 and Furo 2024.01.29 -->
-        <title>printf debugging - openblas_buildsys_snips 0.1.0 documentation</title>
+        <title>printf debugging - OpenBLAS Meson Build Generators</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=a746c00c" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=135e06be" />
     <link rel="stylesheet" type="text/css" href="../_static/sphinx_contributors.css?v=f079e67e" />
@@ -37,7 +38,32 @@
       }
     }
   }
-</style></head>
+</style>
+
+
+<meta name="description" content="Not the most elegant, but certainly the fastest, the easiest approach is to figure out what code path and function call is expected." />
+
+
+<link rel="canonical" href="https://haozeke.github.io/openblas_buildsys_snips/debugging/printf_debugging.html" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="OpenBLAS Meson Build Generators" />
+<meta property="og:title" content="printf debugging | OpenBLAS Meson Build Generators" />
+<meta property="og:description" content="Not the most elegant, but certainly the fastest, the easiest approach is to figure out what code path and function call is expected." />
+<meta property="og:url" content="https://haozeke.github.io/openblas_buildsys_snips/debugging/printf_debugging.html" />
+<meta property="og:image" content="https://haozeke.github.io/openblas_buildsys_snips/_static/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="OpenBLAS Meson Build Generators documentation preview card" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="printf debugging | OpenBLAS Meson Build Generators" />
+<meta name="twitter:description" content="Not the most elegant, but certainly the fastest, the easiest approach is to figure out what code path and function call is expected." />
+<meta name="twitter:image" content="https://haozeke.github.io/openblas_buildsys_snips/_static/og-card.png" />
+<meta name="twitter:image:alt" content="OpenBLAS Meson Build Generators documentation preview card" />
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"printf debugging","description":"Not the most elegant, but certainly the fastest, the easiest approach is to figure out what code path and function call is expected.","url":"https://haozeke.github.io/openblas_buildsys_snips/debugging/printf_debugging.html","isPartOf":{"@type":"WebSite","name":"OpenBLAS Meson Build Generators","url":"https://haozeke.github.io/openblas_buildsys_snips/"},"author":{"@type":"Person","name":"Rohit Goswami","url":"https://rgoswami.me/"}}</script>
+
+</head>
   <body>
     
     <script>
@@ -126,7 +152,7 @@
       </label>
     </div>
     <div class="header-center">
-      <a href="../index.html"><div class="brand">openblas_buildsys_snips 0.1.0 documentation</div></a>
+      <a href="../index.html"><div class="brand">OpenBLAS Meson Build Generators</div></a>
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
@@ -149,7 +175,7 @@
       <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
   
   
-  <span class="sidebar-brand-text">openblas_buildsys_snips 0.1.0 documentation</span>
+  <span class="sidebar-brand-text">OpenBLAS Meson Build Generators</span>
   
 </a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
   <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
@@ -166,14 +192,14 @@
 </ul>
 </li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips.make</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.interface.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.interface</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.blas_kernel.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.blas_kernel</span></code></a></li>
 <li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.log_parser.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.log_parser</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.interface.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.interface</span></code></a></li>
 </ul>
 </li>
 <li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips._data.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips._data</span></code></a></li>
-<li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cli.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cli</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips._utils.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips._utils</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cli.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cli</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -345,7 +371,7 @@ differences other than the actual test failure.</p>
       
     </aside>
   </div>
-</div><script src="../_static/documentation_options.js?v=01f34227"></script>
+</div><script src="../_static/documentation_options.js?v=a58bc63e"></script>
     <script src="../_static/doctools.js?v=888ff710"></script>
     <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../_static/scripts/furo.js?v=32e29ea5"></script>
