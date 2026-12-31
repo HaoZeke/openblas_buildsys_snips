@@ -1,16 +1,22 @@
 name: Build documentation
-on: [pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   build_docs:
     name: Build documentation
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     strategy:
       fail-fast: true
     steps:
-      - uses: actions/checkout@v3
-      - uses: pdm-project/setup-pdm@v3
+      - uses: actions/checkout@v4
+      - uses: pdm-project/setup-pdm@v4
         with:
           python-version: 3.12
           cache: true
@@ -25,10 +31,16 @@ jobs:
           emacs --script scripts/clean_and_convert.el
       - name: Generate documentation
         run: pdm run mkdoc
+      - name: Verify discovery artifacts
+        run: |
+          for f in index.html robots.txt sitemap.xml llms.txt _static/og-card.png; do
+            test -s "docs/build/html/$f"
+          done
       - name: Deploy documentation
-        uses: peaceiris/actions-gh-pages@v3
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch')
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          enable_jekyll: false # No jekyll processing needed
+          enable_jekyll: false
           publish_dir: ./docs/build/html
           keep_files: true

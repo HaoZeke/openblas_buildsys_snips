@@ -1,7 +1,7 @@
 # OpenBLAS `meson.build` generators
 
-A set of functions meant for parsing bits of the OpenBlas build system, both
-`Makefile` and `CMakefile` ariants.
+A set of functions meant for parsing bits of the OpenBLAS build system, both
+`Makefile` and `CMakefile` variants.
 
 ```{toctree}
 :maxdepth: 2
