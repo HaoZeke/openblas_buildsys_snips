@@ -1,0 +1,15 @@
+# Documentation for OpenBLAS Meson build generators
+
+> Parser helpers, design notes, and retained build examples for translating OpenBLAS Makefile and CMake definitions into Meson build files.
+
+This documentation accompanies `openblas_buildsys_snips` and retains worked examples for interface generation, kernel BLAS rules, feasibility studies, and debugging traces.
+
+## Main sections
+
+- [Homepage](https://haozeke.github.io/openblas_buildsys_snips/): Overview and documentation table of contents.
+- [API reference](https://haozeke.github.io/openblas_buildsys_snips/apidocs/index.html): Generated module documentation for `openblas_buildsys_snips`.
+- [Roadmap](https://haozeke.github.io/openblas_buildsys_snips/roadmap/firststeps.html): Initial steps for pairing OpenBLAS build definitions with Meson.
+- [Feasibility notes](https://haozeke.github.io/openblas_buildsys_snips/feasibility/index.html): Prototype level-1 BLAS build examples including `drot`.
+- [Interface and kernel notebooks](https://haozeke.github.io/openblas_buildsys_snips/nb/index.html): Worked examples parsing `interface` and `kernel_blas` rules.
+- [Debugging guides](https://haozeke.github.io/openblas_buildsys_snips/debugging/index.html): Tracing, baseline setup, and profiling notes.
+- [Source repository](https://github.com/HaoZeke/openblas_buildsys_snips): Python package, approval tests, and documentation sources.
