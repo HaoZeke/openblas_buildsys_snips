@@ -48,7 +48,7 @@ intersphinx_mapping = {
 }
 
 templates_path = ["_templates"]
-exclude_patterns = []
+exclude_patterns = [".well-known"]
 
 html_theme = "furo"
 html_title = SITE_NAME
@@ -56,6 +56,7 @@ html_baseurl = SITE_URL
 html_static_path = ["_static"]
 html_extra_path = ["_extra"]
 html_js_files = [
+    ("webmcp.js", {"defer": "defer"}),
     (
         "https://antics-api.turtletech.us/antics.js",
         {"defer": "defer", "data-token": "7d9abf0cc30b4d2c949be94f1b90e9af"},
@@ -175,7 +176,20 @@ def _write_sitemap(app: object, exception: object) -> None:
     (outdir / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def _publish_well_known(app: object, exception: object) -> None:
+    if exception is not None:
+        return
+    import shutil
+
+    src_dir = Path(getattr(app, "confdir")) / "_extra" / ".well-known"
+    out_dir = Path(getattr(app, "outdir"))
+    if src_dir.is_dir():
+        shutil.copytree(src_dir, out_dir / ".well-known", dirs_exist_ok=True)
+    (out_dir / ".nojekyll").touch()
+
+
 def setup(app: object) -> dict[str, object]:
     app.connect("html-page-context", _inject_page_metadata)
     app.connect("build-finished", _write_sitemap)
+    app.connect("build-finished", _publish_well_known)
     return {"parallel_read_safe": True, "parallel_write_safe": True}

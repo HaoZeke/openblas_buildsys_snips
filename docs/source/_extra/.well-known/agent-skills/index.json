@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "openblas-buildsys-snips",
+      "type": "skill-md",
+      "description": "Reference guide for OpenBLAS Meson Build Generators, parser utilities, and retained build examples for translating OpenBLAS Makefile and CMake rules into Meson build files.",
+      "url": "https://haozeke.github.io/openblas_buildsys_snips/.well-known/agent-skills/openblas-buildsys-snips/SKILL.md",
+      "digest": "sha256:72087333cb74091b3dc9d259ad359ba8571b4dea0404b216f110c4e242e4da39"
+    }
+  ]
+}
