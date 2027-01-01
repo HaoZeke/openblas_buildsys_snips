@@ -40,12 +40,14 @@
   }
 </style>
 
+<meta name="color-scheme" content="light dark" />
 
 <meta name="description" content="The general context for the openblas work was to integrate with scipy. In practice the pipeline for this is a bit like this:" />
 
 
 <link rel="canonical" href="https://haozeke.github.io/openblas_buildsys_snips/notes/upstream.html" />
 
+<link rel="service-doc" href="https://haozeke.github.io/openblas_buildsys_snips/llms.txt" type="text/markdown" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="OpenBLAS Meson Build Generators" />
 <meta property="og:title" content="Upstream contribution scheme | OpenBLAS Meson Build Generators" />
@@ -187,19 +189,19 @@
 <ul>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../apidocs/index.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><div class="visually-hidden">Toggle navigation of API Reference</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l3 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cmake.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cmake</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips.cmake</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips.make</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
+<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.log_parser.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.log_parser</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.interface.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.interface</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.blas_kernel.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.blas_kernel</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cmake.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cmake</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips.cmake</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
 <li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cmake.netlib.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cmake.netlib</span></code></a></li>
 </ul>
 </li>
-<li class="toctree-l3 has-children"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make</span></code></a><input class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><div class="visually-hidden">Toggle navigation of openblas_buildsys_snips.make</div><i class="icon"><svg><use href="#svg-arrow-right"></use></svg></i></label><ul>
-<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.blas_kernel.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.blas_kernel</span></code></a></li>
-<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.log_parser.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.log_parser</span></code></a></li>
-<li class="toctree-l4"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.make.interface.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.make.interface</span></code></a></li>
-</ul>
-</li>
+<li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cli.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cli</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips._data.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips._data</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips._utils.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips._utils</span></code></a></li>
-<li class="toctree-l3"><a class="reference internal" href="../apidocs/openblas_buildsys_snips/openblas_buildsys_snips.cli.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">openblas_buildsys_snips.cli</span></code></a></li>
 </ul>
 </li>
 </ul>
@@ -593,6 +595,7 @@ rsync<span class="w"> </span>-zarv<span class="w"> </span>--prune-empty-dirs<spa
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../_static/copybutton.js?v=f281be69"></script>
     <script src="../_static/design-tabs.js?v=36754332"></script>
+    <script defer="defer" src="../_static/webmcp.js?v=27f6781e"></script>
     <script data-token="7d9abf0cc30b4d2c949be94f1b90e9af" defer="defer" src="https://antics-api.turtletech.us/antics.js"></script>
     </body>
 </html>
