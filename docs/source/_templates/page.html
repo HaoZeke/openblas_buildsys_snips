@@ -1,12 +1,14 @@
 {% extends "!page.html" %}
 {% block extrahead %}
 {{ super() }}
+<meta name="color-scheme" content="light dark" />
 {% if page_meta_description %}
 <meta name="description" content="{{ page_meta_description|e }}" />
 {% endif %}
 {% if page_canonical_url %}
 <link rel="canonical" href="{{ page_canonical_url|e }}" />
 {% endif %}
+<link rel="service-doc" href="https://haozeke.github.io/openblas_buildsys_snips/llms.txt" type="text/markdown" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="{{ page_site_name|e }}" />
 <meta property="og:title" content="{{ page_og_title|e }}" />
